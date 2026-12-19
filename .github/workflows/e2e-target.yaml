@@ -48,7 +48,7 @@ jobs:
           collect-step-metrics: true
 
       - if: always()
-        uses: int128/checks-action@a2eebea61a7bb0500920fa53d12f228c839d5d5a # v0.38.0
+        uses: int128/checks-action@5f936de7f61ab50a37ee41d63b5f603d2767b840 # v0.39.0
         with:
           operation: create-check-run
           check-run-name: e2e-target
