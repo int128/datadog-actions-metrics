@@ -37,7 +37,7 @@ jobs:
             core.info(`actor=${context.actor}`)
             core.info(`payload=${JSON.stringify(context.payload, undefined, 2)}`)
 
-      - uses: int128/datadog-actions-metrics@79f70ff1511d696d92257f9d844e90dd03a9fc2e # v1.192.0
+      - uses: int128/datadog-actions-metrics@94572a163111f27fa4604a3d031db4dcd60676af # v1.193.0
         with:
           datadog-api-key: ${{ secrets.DATADOG_API_KEY }}
           collect-job-metrics: true
